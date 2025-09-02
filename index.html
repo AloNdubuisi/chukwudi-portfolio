@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Coding Portfolio</title>
+  <!-- link to custom css -->
+   <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <div class="logo-circle">c</div>
+      <h2>Chukwudike Portfolio</h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="contact-btn">Contact</a>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#">Home</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#">Blog</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello, I’m <br><strong>Chukwudike Chukwusom Godson</strong></h1>
+      <p>
+        I'm a young coder learning basics of Computer HTML, CSS, and Python at <strong> SABI PROGRAMMERS</strong>.  
+        I love building fun projects like games, websites, and apps.  
+        I enjoy making things creative and colorful to share with my friends and family.
+      </p>
+      <button onclick="sayHello()">Say Hello!</button>
+    </div>
+    <div class="hero-img">
+      <img src="images/chukwusom.jpg" alt="Student Picture">
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education" id="education">
+    <h2>My Education</h2>
+      <div class="edu-card">
+        <h3>Secondary School</h3>
+        <p>I have started Secondary School, where I am learning more about science, technology, and programming.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="images/godson-img.PNG" alt="Project 1">
+        <h3>about me</h3>
+        <p>IN this page I constructed somethings about like How I was a young programmer learning skills from SABI PROGRAMMERS.</p>
+      </div>
+      <div class="project-card">
+        <img src="images/login-form.PNG" alt="Project 2">
+        <h3>my login form</h3>
+        <p>I add fun constructed my login form while also making use of the skills I Learnt.</p>
+      </div>
+      <div class="project-card">
+        <img src="images/about-me.page.PNG" alt="Project 3">
+        <h3>about my page</h3>
+        <p>Iconstructed somethings using the skills  I Learnt from SABI PROGRAMMERS.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>My summer Holiday coding Journey ❤️ at SABI PROGRAMMERS| &copy; 2025</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
